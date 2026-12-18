@@ -16,7 +16,7 @@ export function PayFocusLogo() {
       />
       <div className="flex flex-col leading-none">
         <div
-          className="flex items-baseline font-normal tracking-wide text-[#E8CCB7] select-none"
+          className="flex items-baseline font-normal tracking-wide text-white select-none"
           aria-label="PayFocus"
         >
           <span className="text-[19px] sm:text-[22px] leading-none">P</span>
@@ -24,7 +24,7 @@ export function PayFocusLogo() {
           <span className="text-[19px] sm:text-[22px] leading-none">F</span>
           <span className="text-[14px] sm:text-[16px] leading-none">OCUS</span>
         </div>
-        <span className="text-[8.5px] sm:text-[9.5px] font-normal tracking-tight text-[#E8CCB7]/95 mt-1 whitespace-nowrap">
+        <span className="text-[8.5px] sm:text-[9.5px] font-normal tracking-tight text-white/95 mt-1 whitespace-nowrap">
           Connecting You to the Future of Payment
         </span>
       </div>
