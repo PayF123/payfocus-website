@@ -5,20 +5,27 @@ import { NAVIGATION_ITEMS, LOGIN_NAV_ITEM, isRouteActive } from '../../data/navi
 
 export function PayFocusLogo() {
   return (
-    <Link to="/" className="flex items-center gap-2.5 sm:gap-3 group focus:outline-none shrink-0">
-      <div className="w-10 h-10 bg-[#021F59] rounded-lg flex items-center justify-center overflow-hidden shrink-0 border border-[#022873]/20">
-        <img
-          src="/images/payfocus-logo.png"
-          alt="PayFocus"
-          className="w-8 h-8 object-contain"
-        />
-      </div>
+    <Link
+      to="/"
+      className="inline-flex items-center gap-2.5 sm:gap-3 px-3 py-1.5 rounded-lg bg-[#012060] hover:bg-[#022873] border border-[#022873]/40 shadow-sm transition-colors duration-150 focus:outline-none shrink-0"
+    >
+      <img
+        src="/images/payfocus-logo.png"
+        alt="PayFocus"
+        className="w-8 h-8 sm:w-9 sm:h-9 object-contain shrink-0"
+      />
       <div className="flex flex-col leading-none">
-        <span className="text-[19px] sm:text-[21px] font-bold tracking-tight text-[#021F59] group-hover:text-[#022873] transition-colors">
-          PayFocus
-        </span>
-        <span className="text-[10px] sm:text-[11px] font-medium text-[#022873] mt-0.5 whitespace-nowrap">
-          Connecting you to the future of payments
+        <div
+          className="flex items-baseline font-normal tracking-wide text-[#E8CCB7] select-none"
+          aria-label="PayFocus"
+        >
+          <span className="text-[19px] sm:text-[22px] leading-none">P</span>
+          <span className="text-[14px] sm:text-[16px] leading-none">AY</span>
+          <span className="text-[19px] sm:text-[22px] leading-none">F</span>
+          <span className="text-[14px] sm:text-[16px] leading-none">OCUS</span>
+        </div>
+        <span className="text-[8.5px] sm:text-[9.5px] font-normal tracking-tight text-[#E8CCB7]/95 mt-1 whitespace-nowrap">
+          Connecting You to the Future of Payment
         </span>
       </div>
     </Link>
