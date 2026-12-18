@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pf-canvas: #F0F7FF;
+  --pf-band: #F5FAFF;
+  --pf-border: #DCE7F5;
+  --pf-primary: #022873;
+  --pf-primary-dark: #001F3F;
+  --pf-primary-soft: #EBF4FF;
+  --pf-primary-border: #C2D2F2;
+  --pf-cta-bg: #001F3F;
+  --pf-img-filter: none;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--pf-canvas);
+    color: #0F172A;
+    transition: background-color 220ms ease;
+  }
+
+  h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .bg-theme-canvas {
+    background-color: var(--pf-canvas);
+  }
+
+  .bg-theme-band {
+    background-color: var(--pf-band);
+  }
+
+  .border-theme-hairline {
+    border-color: var(--pf-border);
+  }
+
+  .fintech-card {
+    background-color: #FFFFFF;
+    border: 1px solid var(--pf-border);
+    border-radius: 0.75rem;
+    transition: border-color 180ms ease, background-color 180ms ease;
+  }
+
+  .fintech-card-hover {
+    background-color: #FFFFFF;
+    border: 1px solid var(--pf-border);
+    border-radius: 0.75rem;
+    transition: all 180ms ease;
+  }
+
+  .fintech-card-hover:hover {
+    border-color: var(--pf-primary-border);
+    box-shadow: 0 2px 6px 0 rgb(15 23 42 / 0.06);
+  }
+}
+
+/* ==========================================================================
+   Full-Palette Live Theme Preview Overrides
+   (Zero overrides when data-pf-theme="default" -> 100% pixel-identical live)
+   ========================================================================== */
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#022873\] {
+  background-color: var(--pf-primary) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) .hover\:bg-\[\#001F3F\]:hover,
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#001F3F\] {
+  background-color: var(--pf-cta-bg) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#021F59\] {
+  background-color: var(--pf-primary-dark) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) .text-\[\#022873\],
+html[data-pf-theme]:not([data-pf-theme="default"]) .hover\:text-\[\#022873\]:hover,
+html[data-pf-theme]:not([data-pf-theme="default"]) .hover\:text-\[\#001F3F\]:hover {
+  color: var(--pf-primary) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) .border-\[\#022873\],
+html[data-pf-theme]:not([data-pf-theme="default"]) .hover\:border-\[\#022873\]:hover,
+html[data-pf-theme]:not([data-pf-theme="default"]) .focus\:border-\[\#022873\]:focus {
+  border-color: var(--pf-primary) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#EBF4FF\],
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#EBF4FF\]\/70,
+html[data-pf-theme]:not([data-pf-theme="default"]) .hover\:bg-\[\#EBF4FF\]:hover {
+  background-color: var(--pf-primary-soft) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#F5FAFF\],
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#F5FAFF\]\/70,
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#F5FAFF\]\/60,
+html[data-pf-theme]:not([data-pf-theme="default"]) .bg-\[\#F0F7FF\] {
+  background-color: var(--pf-band) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) .border-\[\#C2D2F2\],
+html[data-pf-theme]:not([data-pf-theme="default"]) .border-\[\#93B4E8\],
+html[data-pf-theme]:not([data-pf-theme="default"]) .border-\[\#DCE7F5\] {
+  border-color: var(--pf-border) !important;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) svg rect[fill="#001F3F"] {
+  fill: var(--pf-primary) !important;
+  transition: fill 200ms ease;
+}
+html[data-pf-theme]:not([data-pf-theme="default"]) main img {
+  filter: var(--pf-img-filter);
+  transition: filter 250ms ease;
+}
+
+/* Custom range slider styling bound to active theme primary */
+input[type='range'].fintech-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #E2E8F0;
+  outline: none;
+}
+
+input[type='range'].fintech-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--pf-primary);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 1px var(--pf-primary);
+  cursor: pointer;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+input[type='range'].fintech-slider::-webkit-slider-thumb:hover {
+  background: var(--pf-primary-dark);
+  transform: scale(1.06);
+}
+
+input[type='range'].fintech-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--pf-primary);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 1px var(--pf-primary);
+  cursor: pointer;
+}
